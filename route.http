@@ -1,0 +1,7 @@
+POST http://localhost:3333/produto
+Content-Type: application/json
+
+{
+    "nome": "Produto 1"
+    "price": 10.99
+}
